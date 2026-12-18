@@ -8,12 +8,6 @@ using the cleaned file `air_quality_clean.csv` from the data preparation noteboo
 2. Open a terminal in this folder and run: `pip install -r requirements.txt`
 3. Start it: `streamlit run app.py` (it opens in your browser at http://localhost:8501)
 
-## Put it online (free) so the lecturer can open a link
-1. Create a public GitHub repo and upload `app.py`, `requirements.txt`, `air_quality_clean.csv` and this README.
-2. Go to https://share.streamlit.io, sign in with GitHub, click "Create app".
-3. Choose the repo, branch `main`, main file `app.py`, then "Deploy".
-4. Copy the app link into the paper (section 5) and send it to Member 4 for the user test.
-
 ## What is on the dashboard
 - Filters (sidebar, 6): pollutant, date range, day type, hour of day, season, high-level threshold.
 - KPI cards (4): average level, highest hourly reading, % of hours above threshold, hours shown.
